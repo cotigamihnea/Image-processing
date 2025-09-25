@@ -1,2 +1,2 @@
 # Image-processing
-Ppogram scurt de procesare imagini
+Program scurt de procesare imagini
